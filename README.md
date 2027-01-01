@@ -1,21 +1,24 @@
 ![Prince Tiwari — Full-stack developer working with React, Node.js and Java](./prince-tiwari.svg)
 
 <p align="center">
-  <a href="https://princetiwari.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://raw.githubusercontent.com/princetiwari360/Porfolio/main/PRINCERESUME360.pdf.pdf"><strong>Résumé ↓</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/princetiwariprincetiwari/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:tiwariprince340@gmail.com"><strong>Email me</strong></a>
+  <a href="https://princetiwari.in/"><strong>Portfolio ↗</strong></a> ·
+  <a href="https://raw.githubusercontent.com/princetiwari360/Porfolio/main/PRINCERESUME360.pdf.pdf"><strong>Résumé ↓</strong></a> ·
+  <a href="https://www.linkedin.com/in/princetiwariprincetiwari/"><strong>LinkedIn ↗</strong></a> ·
+  <a href="mailto:tiwariprince340@gmail.com"><strong>Email</strong></a>
 </p>
 
 I’m Prince, an MCA student at Galgotias University. I build booking and shopping apps, from the screens customers use to the APIs and databases behind them.
 
 ## Selected projects
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| **[PrinceStore](https://github.com/princetiwari360/PrinceStore)** | A React checkout and Express API that record orders in MySQL and report sales totals. | [Order controller](https://github.com/princetiwari360/PrinceStore/blob/main/backend/controllers/orderController.js) |
-| **[Luxury Drinks](https://github.com/princetiwari360/luxury-drinks)** | A React storefront with a persistent cart and a separate wishlist. | [Live demo](https://luxury-drinks.vercel.app/) · [Cart logic](https://github.com/princetiwari360/luxury-drinks/blob/main/src/context/CartContext.jsx) |
-| **[Hospital Management System](https://github.com/princetiwari360/HMS-ETE)** | A Java Android app for registering patients, scheduling visits and preparing bills. | [SQLite model](https://github.com/princetiwari360/HMS-ETE/blob/main/app/src/main/java/com/example/hmsete/DatabaseHelper.java) |
+### [PrinceStore](https://github.com/princetiwari360/PrinceStore)
+A React checkout and Express API that record orders in MySQL and report sales totals. [Follow an order through the API →](https://github.com/princetiwari360/PrinceStore/blob/main/backend/controllers/orderController.js)
+
+### [Luxury Drinks](https://github.com/princetiwari360/luxury-drinks)
+A React storefront with a persistent cart and a separate wishlist. [Try the live demo →](https://luxury-drinks.vercel.app/) · [Read the cart logic](https://github.com/princetiwari360/luxury-drinks/blob/main/src/context/CartContext.jsx)
+
+### [Hospital Management System](https://github.com/princetiwari360/HMS-ETE)
+A Java Android app for registering patients, scheduling visits and preparing bills. [Explore the SQLite model →](https://github.com/princetiwari360/HMS-ETE/blob/main/app/src/main/java/com/example/hmsete/DatabaseHelper.java)
 
 ## Building FindMyRoom
 
