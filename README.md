@@ -1,130 +1,37 @@
-<p align="center">
-  <img src="./Banrrr.png" width="100%" alt="Prince Tiwari Banner">
-</p>
+# Prince Tiwari
 
-<h1 align="center">Hi , I'm Prince Tiwari</h1>
+**Full-stack developer · React, Node.js & Java**<br>
+MCA student at Galgotias University
 
-<h3 align="center">
- Full Stack Developer | MERN Stack | Java Developer
-</h3>
+[Portfolio](https://princetiwari.in/) · [LinkedIn](https://www.linkedin.com/in/princetiwariprincetiwari/) · [Email me](mailto:tiwariprince340@gmail.com)
 
-<p align="center">
-Building scalable, responsive and modern web applications.
-</p>
+I build web apps for booking stays and managing online orders. I like working on both sides of a feature, from what a customer sees at checkout to how the server records an order.
 
-<p align="center">
+## Selected work
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=800&color=00E7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;React+%7C+Node.js+%7C+MongoDB;Java+Developer;Building+Scalable+Web+Applications🚀)](https://git.io/typing-svg)
+### [PrinceStore](https://github.com/princetiwari360/PrinceStore) · React, Express, MySQL
 
-</p>
+I built a storefront and an API for managing products and orders. The admin dashboard uses SQL queries to show product counts, order totals and revenue.
 
----
+[Explore the storefront](https://github.com/princetiwari360/PrinceStore/tree/main/frontend/src) · [Read the order controller](https://github.com/princetiwari360/PrinceStore/blob/main/backend/controllers/orderController.js)
 
-#  About Me
+### [Luxury Drinks](https://github.com/princetiwari360/luxury-drinks) · React, Context API
 
--  MCA Student at Galgotias University
--  Full Stack Developer
--  Currently learning Advanced MERN Stack & System Design
--  Passionate about building scalable web applications
--  Java + MERN Stack Enthusiast
--  Email: **tiwariprince340@gmail.com**
--  Portfolio: https://princetiwari.in/
--  LinkedIn: https://www.linkedin.com/in/princetiwariprincetiwari/
+I built a shopping cart that remembers items across visits. Adding the same product again updates its quantity, and React keeps the cart in sync with browser storage.
 
----
+[Try the storefront](https://luxury-drinks.vercel.app/) · [Read the cart logic](https://github.com/princetiwari360/luxury-drinks/blob/main/src/context/CartContext.jsx)
 
-#  Tech Stack
+### [Hospital Management System](https://github.com/princetiwari360/HMS-ETE) · Java, Android, SQLite
 
-<p align="center">
+I built an Android app for registering patients, scheduling appointments and preparing bills. A shared SQLite helper manages the records on the device.
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,react,nodejs,express,mongodb,java,mysql,git,github,vscode,postman,firebase"/>
+[Explore the Android code](https://github.com/princetiwari360/HMS-ETE/tree/main/app/src/main/java/com/example/hmsete)
 
-</p>
+## Currently building · FindMyRoom
 
----
+**React · Node.js · Prisma · Socket.IO · Playwright**<br>
+Private project in development
 
-#  Featured Projects
+FindMyRoom connects guests, property owners and administrators. Guests can compare stays, message owners in real time and download a PDF receipt after a simulated payment.
 
-##  Developer Portfolio
-
-Modern responsive portfolio website.
-
- https://princetiwari.in
-
----
-
-##  MERN Ecommerce
-
-Responsive ecommerce application built using React, Node.js, Express.js and MongoDB.
-
----
-
-##  FullStackMaster
-
-Learning platform with responsive UI and modern design.
-
----
-
-##  Healthcare Application
-
-Healthcare Management System built using Java technologies.
-
----
-
-#  GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=PRINCETIWARI360&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-#  Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PRINCETIWARI360&theme=tokyo-night"/>
-
-</p>
-
----
-
-#  Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/PRINCETIWARI360/PRINCETIWARI360/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-#  Connect With Me
-
-<p align="center">
-
-<a href="https://princetiwari.in">
-<img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com/in/princetiwariprincetiwari/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge"/>
-</a>
-
-<a href="mailto:tiwariprince340@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Send%20Mail-red?style=for-the-badge"/>
-</a>
-
-</p>
-
----
-
-<h2 align="center"> Thanks for Visiting My GitHub Profile </h2>
-
-<p align="center">
-
-![](https://komarev.com/ghpvc/?username=PRINCETIWARI360&color=blue&style=for-the-badge)
-
-</p>
+During testing, I found it was easy to miss listings waiting for approval. I moved alerts into the main navigation so admins can open the exact listing from a notification. Browser tests cover the review flow and check that only authorized staff can open the approval queue.
