@@ -1,37 +1,35 @@
-# Prince Tiwari
+![Prince Tiwari — Full-stack developer working with React, Node.js and Java](./prince-tiwari.svg)
 
-**Full-stack developer · React, Node.js & Java**<br>
-MCA student at Galgotias University
+<p align="center">
+  <a href="https://princetiwari.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/princetiwari360/Porfolio/main/PRINCERESUME360.pdf.pdf"><strong>Résumé ↓</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/princetiwariprincetiwari/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:tiwariprince340@gmail.com"><strong>Email me</strong></a>
+</p>
 
-[Portfolio](https://princetiwari.in/) · [LinkedIn](https://www.linkedin.com/in/princetiwariprincetiwari/) · [Email me](mailto:tiwariprince340@gmail.com)
+I’m Prince, an MCA student at Galgotias University. I build booking and shopping apps, from the screens customers use to the APIs and databases behind them.
 
-I build web apps for booking stays and managing online orders. I like working on both sides of a feature, from what a customer sees at checkout to how the server records an order.
+## Selected projects
 
-## Selected work
+| Project | What I built | Explore |
+| --- | --- | --- |
+| **[PrinceStore](https://github.com/princetiwari360/PrinceStore)** | A React checkout and Express API that record orders in MySQL and report sales totals. | [Order controller](https://github.com/princetiwari360/PrinceStore/blob/main/backend/controllers/orderController.js) |
+| **[Luxury Drinks](https://github.com/princetiwari360/luxury-drinks)** | A React storefront with a persistent cart and a separate wishlist. | [Live demo](https://luxury-drinks.vercel.app/) · [Cart logic](https://github.com/princetiwari360/luxury-drinks/blob/main/src/context/CartContext.jsx) |
+| **[Hospital Management System](https://github.com/princetiwari360/HMS-ETE)** | A Java Android app for registering patients, scheduling visits and preparing bills. | [SQLite model](https://github.com/princetiwari360/HMS-ETE/blob/main/app/src/main/java/com/example/hmsete/DatabaseHelper.java) |
 
-### [PrinceStore](https://github.com/princetiwari360/PrinceStore) · React, Express, MySQL
+## Building FindMyRoom
 
-I built a storefront and an API for managing products and orders. The admin dashboard uses SQL queries to show product counts, order totals and revenue.
+**Private project · React, Express, Prisma, Socket.IO and Playwright**
 
-[Explore the storefront](https://github.com/princetiwari360/PrinceStore/tree/main/frontend/src) · [Read the order controller](https://github.com/princetiwari360/PrinceStore/blob/main/backend/controllers/orderController.js)
+Guests can compare stays, message an owner and request a booking. Owners manage availability and respond to requests. Admins review listings before they appear in search.
 
-### [Luxury Drinks](https://github.com/princetiwari360/luxury-drinks) · React, Context API
+**One problem I worked on**<br>
+During testing, it was easy to miss a new listing because the approval queue was buried in the account menu. I moved alerts into the header and linked each notification to the listing awaiting review. Browser tests check that admins can open it and support staff cannot.
 
-I built a shopping cart that remembers items across visits. Adding the same product again updates its quantity, and React keeps the cart in sync with browser storage.
+**What I test**<br>
+The demo uses synthetic listings and simulated payments. The test suite covers the booking flow from request to PDF receipt, including cancellations and role permissions.
 
-[Try the storefront](https://luxury-drinks.vercel.app/) · [Read the cart logic](https://github.com/princetiwari360/luxury-drinks/blob/main/src/context/CartContext.jsx)
+## More of my work
 
-### [Hospital Management System](https://github.com/princetiwari360/HMS-ETE) · Java, Android, SQLite
-
-I built an Android app for registering patients, scheduling appointments and preparing bills. A shared SQLite helper manages the records on the device.
-
-[Explore the Android code](https://github.com/princetiwari360/HMS-ETE/tree/main/app/src/main/java/com/example/hmsete)
-
-## Currently building · FindMyRoom
-
-**React · Node.js · Prisma · Socket.IO · Playwright**<br>
-Private project in development
-
-FindMyRoom connects guests, property owners and administrators. Guests can compare stays, message owners in real time and download a PDF receipt after a simulated payment.
-
-During testing, I found it was easy to miss listings waiting for approval. I moved alerts into the main navigation so admins can open the exact listing from a notification. Browser tests cover the review flow and check that only authorized staff can open the approval queue.
+[FullStackMaster](https://github.com/princetiwari360/FullStackMaster) — lessons on HTML, CSS, JavaScript and React.<br>
+[Portfolio source](https://github.com/princetiwari360/Porfolio) — an earlier version of my website built with HTML, CSS and JavaScript.
